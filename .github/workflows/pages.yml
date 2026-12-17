@@ -1,6 +1,7 @@
 name: Docs site
+# Runs only when started by hand: the docs site is meant for Cloudflare Pages (see README).
+# To use GitHub Pages instead, set Pages to "GitHub Actions" in the repo settings and run this.
 on:
-  push: { branches: [main] }
   workflow_dispatch:
 permissions:
   contents: read
