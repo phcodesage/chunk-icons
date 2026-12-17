@@ -55,7 +55,7 @@ export const people = {
   'face-cool': ['sunglasses emoji chum', `${HEAD}; dR 6 8.5 5 3.5 1; dR 13 8.5 5 3.5 1; kL 11 9.5 13 9.5; kP M9 14.5C10.5 16 13.5 16 15 14.5`, { anim: 'tilt' }],
   'face-angry': ['mad emoji chum', `${HEAD}; ${EYES}; kL 7 7.5 10.5 8.5; kL 17 7.5 13.5 8.5; kP M8.5 16.5C10 14.5 14 14.5 15.5 16.5`, { anim: 'shake', sound: 'thud' }],
   'face-sleepy': ['tired sleep emoji chum', `${HEAD}; kL 7.5 11 10.5 11; kL 13.5 11 16.5 11; kL 10.5 15.5 13.5 15.5`, { anim: 'float' }],
-  'face-hush': ['quiet shh secret emoji chum', `${HEAD}; ${EYES}; aR 10.8 12.5 2.4 6.5 1.2`, { anim: 'jiggle' }],
+  'face-hush': ['quiet shh secret emoji chum', `${HEAD}; ${EYES}; aR 10.8 12.5 2.4 6.5 1.2; kR 10.8 12.5 2.4 6.5 1.2`, { anim: 'jiggle' }],
   crown: ['king queen winner premium', 'bP M3.5 8L7.5 12L12 5L16.5 12L20.5 8L19 18H5Z; kL 5.6 15 18.4 15', { sound: 'coin', nh: 1 }],
   ghost: ['spooky halloween boo', 'wP M5.5 20.5V10.5a6.5 6.5 0 0 1 13 0V20.5L16.3 18.5L14.2 20.5L12 18.5L9.8 20.5L7.7 18.5Z; dR 8.8 9.5 2 3 1; dR 13.2 9.5 2 3 1', { anim: 'float' }],
 };
@@ -65,7 +65,7 @@ export const travel = {
   map: ['location route travel', 'bP M3 6L9 3.5L15 6L21 3.5V18L15 20.5L9 18L3 20.5Z; kL 9 3.5 9 18; kL 15 6 15 20.5', { anim: 'flip', nh: 1 }],
   'map-pin': ['location place marker', 'bP M12 21C12 21 5 14.5 5 9.5a7 7 0 0 1 14 0C19 14.5 12 21 12 21Z; wC 12 9.5 2.6', { anim: 'bounce', sound: 'pop', nh: 1 }],
   navigation: ['direction gps arrow', 'bG 12 2.5 19.5 20.5 12 16.5 4.5 20.5', { anim: 'nudge-up', nh: 1 }],
-  compass: ['direction explore north', 'bC 12 12 8.5; aG 15 9 13.2 13.2 9 15 10.8 10.8', { anim: 'spin' }],
+  compass: ['direction explore north', 'bC 12 12 8.5; aG 15 9 13.2 13.2 9 15 10.8 10.8; kG 15 9 13.2 13.2 9 15 10.8 10.8', { anim: 'spin' }],
   car: ['vehicle drive auto', 'bP M3 13L5 7.5A2 2 0 0 1 6.9 6H17.1A2 2 0 0 1 19 7.5L21 13V17A1 1 0 0 1 20 18H4A1 1 0 0 1 3 17Z; wP M6.5 11.5L7.6 8.5H16.4L17.5 11.5Z; aR 5.5 16 4 4.5 1.2; aR 14.5 16 4 4.5 1.2', { nh: 1 }],
   bus: ['transport vehicle public', 'bR 4 3 16 15 2.5; wR 6.5 5.5 11 5.5 1; aR 6 17 3.5 3.5 .8; aR 14.5 17 3.5 3.5 .8; dC 7.5 14 1; dC 16.5 14 1', { nh: 1 }],
   train: ['transport rail subway', 'lL 7 21 9 18; lL 17 21 15 18; bR 5 3 14 15 3; wR 7.5 6 9 5 1; dC 8.5 14.5 1; dC 15.5 14.5 1', { nh: 1 }],

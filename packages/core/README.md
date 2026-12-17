@@ -1,6 +1,6 @@
 # Chunk Icons
 
-Free, open-source animated icons in the blocky **Chunk Chums** style. 334 icons, four styles, spring motion on hover or tap, optional tiny sounds, and packages for React, Vue, Svelte, web components and plain SVG.
+Free, open-source animated icons in the blocky **Chunk Chums** style. 800+ icons, four styles, spring motion on hover or tap, optional tiny sounds, and packages for React, Vue, Svelte, web components and plain SVG.
 
 ![Chunk Icons preview](docs/preview.png)
 

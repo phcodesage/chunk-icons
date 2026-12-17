@@ -1,6 +1,6 @@
 # @chunkicons/react
 
-[Chunk Icons](https://github.com/phcodesage/chunk-icons) for React: 334 free, animated, blocky icons in the Chunk Chums style. MIT licensed.
+[Chunk Icons](https://github.com/phcodesage/chunk-icons) for React: 800+ free, animated, blocky icons in the Chunk Chums style. MIT licensed.
 
 ```sh
 npm i @chunkicons/react

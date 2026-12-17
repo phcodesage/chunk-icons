@@ -1,6 +1,6 @@
 # @chunkicons/svelte
 
-[Chunk Icons](https://github.com/phcodesage/chunk-icons) for Svelte: 334 free, animated, blocky icons in the Chunk Chums style. MIT licensed.
+[Chunk Icons](https://github.com/phcodesage/chunk-icons) for Svelte: 800+ free, animated, blocky icons in the Chunk Chums style. MIT licensed.
 
 ```sh
 npm i @chunkicons/svelte

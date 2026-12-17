@@ -25,7 +25,7 @@ for (const [name, icon] of Object.entries(icons)) {
   }
 }
 assert.equal(meta.count, Object.keys(icons).length);
-assert.ok(meta.count >= 300, 'at least 300 icons');
+assert.ok(meta.count >= 800, 'at least 800 icons');
 
 // options reach the output
 const s = CI.toSvg(CI.bell, { size: 40, strokeWidth: 3, color: 'red', fill: 'blue', animation: 'spin', trigger: 'tap', class: 'x' });

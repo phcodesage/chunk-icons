@@ -1,6 +1,6 @@
 # Chunk Icons
 
-Free, open-source animated icons in the blocky **Chunk Chums** style. 334 icons, four styles, spring motion on hover or tap, optional tiny sounds, and packages for React, Vue, Svelte, web components and plain SVG.
+Free, open-source animated icons in the blocky **Chunk Chums** style. 800+ icons, four styles, spring motion on hover or tap, optional tiny sounds, and packages for React, Vue, Svelte, web components and plain SVG.
 
 ![Chunk Icons preview](docs/preview.png)
 
@@ -143,7 +143,7 @@ The animation styles are added to the page the first time an icon mounts. If you
 
 ## Categories
 
-arrows, interface, communication, media, files, time, devices, commerce, weather, people, travel, objects, food and chunk-chums (characters, the lucky block, coins, snowmen, the reindeer and friends). Browse and copy them on the docs site, or run `npx chunkicons list`.
+819 icons in 28 categories: arrows, interface, communication, media, files, time, devices, commerce, editor, charts, layout, shapes, math, security, maps, buildings, weather, nature, people, social, health, sports, education, home, travel, objects, food and chunk-chums (characters, the lucky block, coins, snowmen, the reindeer and friends). Browse and copy them on the docs site, or run `npx chunkicons list`.
 
 ## Develop
 
@@ -166,6 +166,14 @@ Icons are drawn in `icons/defs-*.mjs` with a short drawing syntax that `scripts/
 - Vue 3.5 with Vite 6 (browser and SSR)
 - Svelte 5 with Vite 6 (browser and SSR)
 - Web component and `toSvg` with Vite 6, and the one-file CDN script with no build step
+
+## Deploying the docs site
+
+The docs site is a static folder, so it can go on Cloudflare Pages (not set up yet). Connect the repo in Cloudflare Pages and use:
+
+- Build command: `npm ci && npm run build && npm run site`
+- Build output directory: `.site`
+- Environment variable: `NODE_VERSION=22`
 
 ## Not done yet
 
