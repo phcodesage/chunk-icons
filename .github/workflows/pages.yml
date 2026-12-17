@@ -9,6 +9,8 @@ permissions:
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   deploy:
+    # GitHub Pages needs a public repo (on a free plan) with Pages set to "GitHub Actions".
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
     steps:
@@ -19,7 +21,6 @@ jobs:
       - run: npm run build
       - run: npm run site
       - uses: actions/configure-pages@v5
-        with: { enablement: true }
       - uses: actions/upload-pages-artifact@v3
         with: { path: .site }
       - id: deploy

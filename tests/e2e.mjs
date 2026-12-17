@@ -37,6 +37,7 @@ function serve(dir) {
   return new Promise((ok) => {
     const s = createServer((req, res) => {
       let p = decodeURIComponent(req.url.split('?')[0]);
+      if (p === '/favicon.ico') { res.writeHead(204); return res.end(); } // full Chrome asks for one
       if (p.endsWith('/')) p += 'index.html';
       const f = join(dir, p);
       if (!existsSync(f)) { res.writeHead(404); return res.end(); }
