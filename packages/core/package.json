@@ -1,0 +1,31 @@
+{
+  "name": "chunkicons",
+  "version": "0.1.0",
+  "description": "Animated blocky icons in the Chunk Chums style. Plain SVG, web component, CLI. Free and MIT licensed.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/phcodesage/chunk-icons.git", "directory": "packages/core" },
+  "homepage": "https://github.com/phcodesage/chunk-icons#readme",
+  "bugs": "https://github.com/phcodesage/chunk-icons/issues",
+  "keywords": ["icons", "svg", "animated-icons", "blocky", "web-component", "chunk-chums"],
+  "sideEffects": ["./dist/element.js", "./dist/chunkicons.element.min.js"],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": { "chunkicons": "./bin/chunkicons.mjs" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./core": { "types": "./dist/core.d.ts", "default": "./src/core.js" },
+    "./all": { "types": "./dist/all.d.ts", "default": "./dist/all.js" },
+    "./icons/*": { "types": "./dist/icons/*.d.ts", "default": "./dist/icons/*.js" },
+    "./element": { "types": "./dist/element.d.ts", "default": "./dist/element.js" },
+    "./element-core": { "types": "./dist/element-core.d.ts", "default": "./src/element.js" },
+    "./styles.css": "./dist/styles.css",
+    "./meta.json": "./dist/meta.json",
+    "./sprite/*": "./dist/sprite/*",
+    "./svg/*": "./dist/svg/*",
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src", "bin", "README.md", "LICENSE"]
+}

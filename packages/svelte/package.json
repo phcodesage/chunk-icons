@@ -1,0 +1,23 @@
+{
+  "name": "@chunkicons/svelte",
+  "version": "0.1.0",
+  "description": "Chunk Icons as Svelte components: animated blocky icons in the Chunk Chums style. MIT licensed.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/phcodesage/chunk-icons.git", "directory": "packages/svelte" },
+  "homepage": "https://github.com/phcodesage/chunk-icons#readme",
+  "bugs": "https://github.com/phcodesage/chunk-icons/issues",
+  "keywords": ["icons", "svelte", "svg", "animated-icons", "blocky", "chunk-chums"],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "svelte": "./dist/index.js",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "svelte": "./dist/index.js", "default": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "dependencies": { "chunkicons": "^0.1.0" },
+  "peerDependencies": { "svelte": ">=4" }
+}

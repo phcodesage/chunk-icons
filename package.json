@@ -1,0 +1,25 @@
+{
+  "name": "chunk-icons-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/react",
+    "packages/vue",
+    "packages/svelte"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/bundle.mjs",
+    "site": "node scripts/build-site.mjs",
+    "sheet": "node scripts/sheet.mjs",
+    "test": "node tests/unit.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "puppeteer-core": "^24.43.1"
+  }
+}

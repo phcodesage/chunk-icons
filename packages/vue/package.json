@@ -1,0 +1,23 @@
+{
+  "name": "@chunkicons/vue",
+  "version": "0.1.0",
+  "description": "Chunk Icons as Vue 3 components: animated blocky icons in the Chunk Chums style. MIT licensed.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/phcodesage/chunk-icons.git", "directory": "packages/vue" },
+  "homepage": "https://github.com/phcodesage/chunk-icons#readme",
+  "bugs": "https://github.com/phcodesage/chunk-icons/issues",
+  "keywords": ["icons", "vue", "svg", "animated-icons", "blocky", "chunk-chums"],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "dependencies": { "chunkicons": "^0.1.0" },
+  "peerDependencies": { "vue": ">=3.2" }
+}
