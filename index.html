@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chunk Icons — 819 free animated blocky icons · phcodesage</title>
+<meta name="description" content="Free, open-source animated blocky icons in the Chunk Chums style for React, Vue, Svelte, web components and plain SVG.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://phcodesage.github.io/chunk-icons/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="phcodesage — Rechcel Toledo" />
+  <meta property="og:title" content="Chunk Icons — 819 free animated blocky icons · phcodesage" />
+  <meta property="og:description" content="Free, open-source animated blocky icons in the Chunk Chums style for React, Vue, Svelte, web components and plain SVG." />
+  <meta property="og:url" content="https://phcodesage.github.io/chunk-icons/" />
+  <meta property="og:image" content="https://phcodesage.github.io/assets/projects/lab/chunk-icons.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@phcodesage" />
+  <meta name="twitter:creator" content="@phcodesage" />
+  <meta name="twitter:title" content="Chunk Icons — 819 free animated blocky icons · phcodesage" />
+  <meta name="twitter:description" content="Free, open-source animated blocky icons in the Chunk Chums style for React, Vue, Svelte, web components and plain SVG." />
+  <meta name="twitter:image" content="https://phcodesage.github.io/assets/projects/lab/chunk-icons.webp" />
+  <meta name="author" content="Rechcel Toledo (phcodesage)" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Chunk Icons", "url": "https://phcodesage.github.io/chunk-icons/", "description": "819 free, MIT-licensed animated blocky icons with packages for React, Vue, Svelte, web components and plain SVG.", "applicationCategory": "DesignApplication", "operatingSystem": "Web browser", "image": "https://phcodesage.github.io/assets/projects/lab/chunk-icons.webp", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://phcodesage.github.io/#rechcel-toledo", "name": "Rechcel Toledo", "alternateName": "phcodesage", "url": "https://phcodesage.github.io/"}, "sameAs": ["https://github.com/phcodesage/chunk-icons"], "isPartOf": {"@type": "WebSite", "name": "phcodesage", "url": "https://phcodesage.github.io/"}}</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span id="logo"></span><b>Chunk Icons</b><span class="count" id="count"></span></div>
+  <nav><a href="#install">Install</a><a href="https://github.com/phcodesage/chunk-icons">GitHub</a><a class="donate-btn" href="https://ko-fi.com/phcodesage" target="_blank" rel="noreferrer">☕ Donate</a></nav>
+</header>
+<section class="hero">
+  <h1>Blocky icons that bounce back.</h1>
+  <p>Free, MIT-licensed animated icons in the Chunk Chums style. Spring motion on hover or tap, optional little sounds, four styles, and packages for React, Vue, Svelte, web components and plain SVG.</p>
+  <div class="hero-row" id="hero"></div>
+</section>
+<section class="tools">
+  <input id="q" type="search" placeholder="Search icons, like bell, arrow or chum" autocomplete="off">
+  <div class="seg" id="variants"></div>
+  <label>Size <input id="size" type="range" min="16" max="64" value="32"></label>
+  <label class="sw"><input type="color" id="ink" value="#1B1A3A">Line</label>
+  <label class="sw"><input type="color" id="fill" value="#FFD23F">Fill</label>
+  <label class="sw"><input type="color" id="accent" value="#F27B2A">Accent</label>
+  <label class="sw"><input type="color" id="second" value="#2E8FE0">Second</label>
+  <label class="chk"><input type="checkbox" id="sound">Sounds</label>
+  <button id="reset" class="link">Reset</button>
+</section>
+<div class="cats" id="cats"></div>
+<main id="grid" class="grid"></main>
+<p id="empty" class="empty" hidden>No icons match. Try another word.</p>
+
+<section id="install" class="install">
+  <h2>Install</h2>
+  <div class="tabs" id="itabs"></div>
+  <pre><code id="icode"></code></pre>
+  <button class="copy" data-copy="icode">Copy</button>
+  <p class="note">Hover plays the spring animation, and so does hovering a button that holds the icon. Set <code>trigger="tap"</code> to play it on tap, <code>trigger="loop"</code> to keep it going, or <code>animated={false}</code> for a still icon. Animations switch off for people who ask their device for reduced motion. Sounds stay off until you call <code>setSoundEnabled(true)</code>.</p>
+</section>
+
+<dialog id="dlg">
+  <div class="dlg-head"><div id="dprev"></div><div><h3 id="dname"></h3><p id="dmeta"></p></div><button class="x" id="dclose" aria-label="Close">×</button></div>
+  <div class="tabs" id="dtabs"></div>
+  <pre><code id="dcode"></code></pre>
+  <div class="dlg-actions"><button class="copy" data-copy="dcode">Copy</button><button id="dl" class="ghost">Download SVG</button></div>
+</dialog>
+<footer>MIT licensed. Made by <a href="https://phcodesage.github.io/">Rechcel Toledo (phcodesage)</a>. Every icon is drawn from scratch for Chunk Icons. <a href="https://github.com/phcodesage/chunk-icons">Source on GitHub</a> · Free forever, kept going by tips: <a href="https://ko-fi.com/phcodesage">Ko-fi</a> or <a href="https://www.buymeacoffee.com/phcodesagep">Buy Me a Coffee</a></footer>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
