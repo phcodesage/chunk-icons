@@ -46,3 +46,6 @@ footer{padding:24px;border-top:3px solid var(--line);background:var(--y);font-si
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:8px 16px;border-radius:12px;font-weight:700;transition:transform .25s,opacity .25s;opacity:0;pointer-events:none}
 #toast.on{transform:translateX(-50%) translateY(0);opacity:1}
 @media (max-width:600px){.hero h1{font-size:32px}.tools{position:static}}
+
+.top nav .donate-btn{margin-left:14px;padding:5px 12px;background:var(--o);color:#fff;border:2px solid var(--line);border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 3px 0 var(--line)}
+.top nav .donate-btn:hover{transform:translateY(-1px)}
