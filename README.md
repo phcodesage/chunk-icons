@@ -169,7 +169,9 @@ Icons are drawn in `icons/defs-*.mjs` with a short drawing syntax that `scripts/
 
 ## Deploying the docs site
 
-The docs site is a static folder, so it can go on Cloudflare Pages (not set up yet). Connect the repo in Cloudflare Pages and use:
+The docs site is live at https://phcodesage.github.io/chunk-icons/. The `Docs site` workflow builds it on every push to `main` and publishes it to the `gh-pages` branch.
+
+It's a static folder, so it can also go on Cloudflare Pages. Connect the repo there and use:
 
 - Build command: `npm ci && npm run build && npm run site`
 - Build output directory: `.site`
